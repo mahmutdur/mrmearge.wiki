@@ -16,7 +16,7 @@ The Rasperry PI costs about 25$, you also need a SDHC card for OS minimum 2GB.
 Before starting, make sure that:
 
 The chip is not electrically damaged, is 3.3V, (Check the datasheet for your chip)
-![Schematic](https://www.mrme.net/donload/MSI_Jspi1_bios_raspberry.png)
+![Schematic](https://www.mrme.net/download/MSI_Jspi1_bios_raspberry.png)
 
 The chip is supported by the free software "Flashrom" (>LINK<). It has worked with all the chips i've tried so far. Note: It's not recommended to use another SPI chip of different vendor or model. Same model in different case will work fine.
 (Failed ME Update) The chipset on the motherboard is new enough to have the ME firmware in the BIOS, some older chipsets use a seperate chip and that will be more complicated.

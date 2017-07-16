@@ -42,8 +42,9 @@ $ cd flashrom
 
 Copy 2 file ( flashchips.c, flashchips.h) to your Raspberry, i usually use filezilla /flashrom
 
-https://www.mrme.net/donload/flashchips.c
-https://www.mrme.net/donload/flashchips.h
+https://www.mrme.net/download/flashchips.c
+
+https://www.mrme.net/download/flashchips.h
 
 $ make
 $ sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 

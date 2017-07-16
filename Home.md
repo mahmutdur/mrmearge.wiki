@@ -32,13 +32,13 @@ A soldering iron is recomended.
 On your Raspberry, download Flashrom http://www.flashrom.org i use the latest source and compile it for best chip support, 
 to compile, open a terminal run:
 
-$ modprobe spi_bcm2835
+$ **modprobe spi_bcm2835**
 
-$ modprobe spidev
+$ **modprobe spidev**
 
-$ svn co https://code.coreboot.org/svn/flashrom/trunk flashrom
+$ **svn co https://code.coreboot.org/svn/flashrom/trunk flashrom**
 
-$ cd flashrom
+$ **cd flashrom**
 
 Copy 2 file ( flashchips.c, flashchips.h) to your Raspberry, i usually use filezilla /flashrom
 
@@ -46,22 +46,22 @@ https://www.mrme.net/download/flashchips.c
 
 https://www.mrme.net/download/flashchips.h
 
-$ make
-$ sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 
+$ **make**
+$ **sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 **
 
-Copy 1.rom to your Raspberry, i usually just put it in /tmp
+Copy E7A34AMS.160 to your Raspberry, i usually just put it in /tmp
 
 On Linux what you type in a teminal is case sensitive.
 
-$ md5sum /tmp/E7A34AMS.160
+$ **md5sum /tmp/E7A34AMS.160**
 
 
 To erase the chip (not needed on most chips) run:
 
 
-$ sudo ./flashrom -E -p linux_spi:dev=/dev/spidev0.0
+$ **sudo ./flashrom -E -p linux_spi:dev=/dev/spidev0.0**
 
-$ sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 -w /tmp/E7A34AMS.160 -V
+$ **sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 -w /tmp/E7A34AMS.160 -V**
 
 
 

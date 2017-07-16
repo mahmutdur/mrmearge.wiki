@@ -47,6 +47,7 @@ https://www.mrme.net/download/flashchips.c
 https://www.mrme.net/download/flashchips.h
 
 $ **make**
+
 $ **sudo ./flashrom -p linux_spi:dev=/dev/spidev0.0 **
 
 Copy E7A34AMS.160 to your Raspberry, i usually just put it in /tmp

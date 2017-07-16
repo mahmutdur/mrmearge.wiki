@@ -33,8 +33,11 @@ On your Raspberry, download Flashrom http://www.flashrom.org i use the latest so
 to compile, open a terminal run:
 
 $ modprobe spi_bcm2835
+
 $ modprobe spidev
+
 $ svn co https://code.coreboot.org/svn/flashrom/trunk flashrom
+
 $ cd flashrom
 
 Copy 2 file ( flashchips.c, flashchips.h) to your Raspberry, i usually use filezilla /flashrom
